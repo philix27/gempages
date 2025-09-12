@@ -1,7 +1,5 @@
 "use client"
 
-import { style } from "framer-motion/client";
-
 export default function GastroSection() {
   const Section = (props: { imgFirst?: boolean; title: string; desc: string; img: string }) => (
     // <div className={`grid grid-cols-1 md:grid-cols-[50%_50%] gap-x-6 text-black px-10 mb-[50px]`}
