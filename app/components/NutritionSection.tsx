@@ -5,12 +5,12 @@ export default function NutritionSection() {
       <div
         className={`max-w-[1240px] grid grid-cols-1 md:grid-cols-[50%_50%] gap-x-6 mt-6 text-black px-10 `}
       >
-        <div className={`w-[90%] mb-10 `}>
+        <div className={`md:w-[90%] w-full mb-10 `}>
           <p className={`text-[35px] font-semibold mt-10`}>
             Nutrition is the foundation for <br /> longer, healthier lives in
             dogs.
           </p>
-          <h3 className={`mt-3`}>
+          <h3 className={`mt-3 text-justify`}>
             {`Invest in your dog's future with our scientifically formulated
             superfood-powered supplements. Give them the nutrition they deserve
             and watch them thrive with vitality, energy, and the joy of a

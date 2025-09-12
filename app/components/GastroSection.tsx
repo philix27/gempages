@@ -1,36 +1,31 @@
 "use client"
 
 export default function GastroSection() {
+  const Img = ({ link }: { link: string }) => (<div className={`md:w-[50%] w-full`}>
+    <img src={link} alt="" className={`md:w-[570px] w-[370px] md:h-[480px] h-[280px]`} />
+  </div>)
+
+
+  const TextContent = (props: { title: string; desc: string }) => (
+    <div className={`md:w-[50%] w-full  md:mt-0 mt-4`}>
+      <p className={`md:text-[35px] text-[25px] font-semibold md:w-[80%] w-full`} style={{ lineHeight: 1.2 }}>
+        {props.title}
+      </p>
+      <p className={`mt-3 text-[#424153] text-[16px] text-justify`}>
+        {props.desc}
+      </p>
+    </div>
+  )
   const Section = (props: { imgFirst?: boolean; title: string; desc: string; img: string }) => (
-    // <div className={`grid grid-cols-1 md:grid-cols-[50%_50%] gap-x-6 text-black px-10 mb-[50px]`}
-    <div className={`flex items-center justify-between space-x-10 flex-row text-black px-10 mb-[50px] w-full`}
+    <div className={`flex flex-col items-center justify-between space-x-0 md:space-x-10 md:flex-row text-black px-10 mb-[50px] w-full `}
     >
       {props.imgFirst ?
-        <div className={`w-[50%]`}>
-          <img src={props.img} alt="" className={`w-[570px] h-[480px]`} />
-        </div> :
-        <div className={`w-[50%]`}>
-          <p className={`text-[35px] font-semibold w-[80%]`} style={{ lineHeight: 1.2 }}>
-            {props.title}
-          </p>
-          <p className={`mt-3 text-[#424153] text-[16px]`}>
-            {props.desc}
-          </p>
-        </div>
+        <Img link={props.img} /> : <TextContent title={props.title} desc={props.desc} />
       }
 
-      {!props.imgFirst ? <div className={`w-[50%]`}>
-        <img src={props.img} alt="" className={`w-[570px] h-[480px]`} />
-      </div> :
-
-        <div className={`w-[50%]`}>
-          <p className={`text-[35px] font-semibold w-[80%]`} style={{ lineHeight: 1.2 }}>
-            {props.title}
-          </p>
-          <p className={`mt-3 text-[#424153] text-[16px]`}>
-            {props.desc}
-          </p>
-        </div>}
+      {!props.imgFirst ?
+        <Img link={props.img} /> : <TextContent title={props.title} desc={props.desc} />
+      }
     </div>
   )
 

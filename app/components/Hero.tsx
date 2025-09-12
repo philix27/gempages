@@ -3,7 +3,7 @@
 export default function HeroSection() {
 
   const Section = (props: { title: string; subtitle: string; img: string; alt?: string }) => (
-    <div className="flex space-x-2 items-center">
+    <div className="flex space-x-2 items-center md:flex-row flex-col w-[70%] md:w-full mt-5 md:mt-0">
       <img src={props.img} alt="Real Food" className=" h-[60px] w-[65px]" />
       <div className="text-center md:text-left">
         <h3 className="font-bold text-[20px] text-[#161723]">{props.title}</h3>
@@ -17,11 +17,11 @@ export default function HeroSection() {
   return (
     <div className="w-full flex items-center justify-center ">
       <div className="max-w-[1240px] pb-[50px] text-black px-4 md:px-10">
-        <div className="flex items-center justify-center text-center mt-[50px]">
-          <h1 className="text-[40px] font-bold mt-10">What makes us different</h1>
+        <div className="flex items-center justify-center text-center md:mt-[50px] mt-[20px]">
+          <h1 className="md:text-[40px] text-[30px] font-bold mt-10">What makes us different</h1>
         </div>
         <div className="flex items-center justify-center text-center mb-[30px]">
-          <h1 className="text-[40px] font-bold px-2">makes them stronger</h1>
+          <h1 className="md:text-[40px] text-[30px] font-bold px-2">makes them stronger</h1>
         </div>
 
         <div className="md:flex md:items-center md:justify-between mt-4 md:flex space-x-5">
